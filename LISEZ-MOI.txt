@@ -7,3 +7,7 @@ Conservez les images dans le dossier assets/.
 N'ajoutez aucune dépendance ou bibliothèque externe.
 N'inscrivez jamais de données personnelles réelles dans le formulaire de démonstration.
 Avant toute modification du HTML, initialisez Git et créez le premier commit.
+
+Lien du dépôt : https://github.com/Bouesling/WC1_SectionB/
+
+Lien du site publié avec GitHub Pages : https://bouesling.github.io/WC1_SectionB/
